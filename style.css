@@ -1,0 +1,112 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+    background-color: #fff;
+    padding: 20px;
+}
+
+.app-shell {
+    width: 100%;
+    max-width: 460px;
+    margin: 24px auto;
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    padding: 20px;
+}
+
+.eyebrow {
+    margin: 0;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #666;
+}
+
+h1 {
+    margin: 8px 0;
+    font-size: 1.5rem;
+}
+
+.subtitle {
+    margin: 0 0 16px;
+    color: #555;
+}
+
+#actionBtn {
+    width: 100%;
+    border: 1px solid #bdbdbd;
+    border-radius: 4px;
+    background: #f0f0f0;
+    color: #222;
+    padding: 10px 14px;
+    font-size: 1rem;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+#actionBtn:hover {
+    background: #e6e6e6;
+}
+
+#actionBtn:active {
+    background: #dcdcdc;
+}
+
+#actionBtn:focus-visible {
+    outline: 1px solid #999;
+    outline-offset: 2px;
+}
+
+#actionBtn:disabled {
+    opacity: 1;
+    cursor: not-allowed;
+    background: #f3f3f3;
+    border-color: #d3d3d3;
+    color: #888;
+}
+
+.status {
+    margin-top: 14px;
+    min-height: 24px;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    background: #fff;
+    color: #444;
+}
+
+.status.ok {
+    border-color: #ddd;
+    background: #fff;
+    color: #444;
+}
+
+.status.warn {
+    border-color: #ddd;
+    background: #fff;
+    color: #666;
+}
+
+.meter {
+    margin-top: 14px;
+    display: flex;
+    gap: 8px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border: 1px solid #777;
+    border-radius: 50%;
+    background: #eee;
+}
+
+.dot.on {
+    background: #777;
+}
